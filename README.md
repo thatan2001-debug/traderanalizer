@@ -1,0 +1,2 @@
+# traderanalizer
+Analizador deportivo
